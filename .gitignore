@@ -1,0 +1,9 @@
+.DS_Store
+*.log
+.env
+.env.*
+node_modules/
+tmp/
+dist/
+*.mp4
+!demo/clauseledger-demo-16x9.mp4
