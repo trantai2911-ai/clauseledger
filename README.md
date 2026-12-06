@@ -8,11 +8,25 @@ ClauseLedger combines a **reusable pure Gno clause-auditing library** (`gno.land
 
 ## Live Deployment (Gno.land Onyx Testnet — `onyx-1`)
 
-- **Live Realm (`gnoweb`):** `https://onyx.testnets.gno.land/r/g1jnhmghp5g4dj90ru2wzuvd7jcgydfsfptr5805/clauseledger`
-- **Reusable Pure Package:** `https://onyx.testnets.gno.land/p/g1jnhmghp5g4dj90ru2wzuvd7jcgydfsfptr5805/clauses`
-- **Clause Risk Rulebook View:** `https://onyx.testnets.gno.land/r/g1jnhmghp5g4dj90ru2wzuvd7jcgydfsfptr5805/clauseledger:analyzer`
-- **Protocol Stats JSON:** `https://onyx.testnets.gno.land/r/g1jnhmghp5g4dj90ru2wzuvd7jcgydfsfptr5805/clauseledger:stats.json`
+- **Live Realm (`gnoweb`):** https://onyx.testnets.gno.land/r/g1jnhmghp5g4dj90ru2wzuvd7jcgydfsfptr5805/clauseledger (Deployed at Block `#1662513`, TX `MzQ3+X8XJgr9oVVqOEjP6ujFNjGsCBumH+lnRmRdHAY=`)
+- **Reusable Pure Package:** https://onyx.testnets.gno.land/p/g1jnhmghp5g4dj90ru2wzuvd7jcgydfsfptr5805/clauses (Deployed at Block `#1662501`, TX `40VZRR4lBY45a+3znizuc6ycYWPV4t2LeWLuoSC23xY=`)
+- **Clause Risk Rulebook View:** https://onyx.testnets.gno.land/r/g1jnhmghp5g4dj90ru2wzuvd7jcgydfsfptr5805/clauseledger:analyzer
+- **Protocol Stats JSON:** https://onyx.testnets.gno.land/r/g1jnhmghp5g4dj90ru2wzuvd7jcgydfsfptr5805/clauseledger:stats.json
 - **Network:** Onyx Testnet (`chain-id: onyx-1`, RPC: `https://rpc.onyx.testnets.gno.land:443`)
+
+### Live On-Chain Seeded Agreements (Verified on Onyx)
+
+| Agreement | Status | Risk Grade | Escrow | Live Link |
+|---|---|---|---|---|
+| **CL-0001** — *Gno Realm Security Audit & Regression Suite* | `COMPLETED` (`#1662537` -> `#1662540`) | `LOW` (`0/100`) | `2,000,000 ugnot` released to counterparty | [Inspect CL-0001](https://onyx.testnets.gno.land/r/g1jnhmghp5g4dj90ru2wzuvd7jcgydfsfptr5805/clauseledger:agreement/CL-0001) |
+| **CL-0002** — *DAO Governance RPC Indexer & CLI* | `ACTIVE` (`#1662541` -> `#1662542`) | `LOW` (`12/100`, flags `CL-04`) | `3,500,000 ugnot` locked | [Inspect CL-0002](https://onyx.testnets.gno.land/r/g1jnhmghp5g4dj90ru2wzuvd7jcgydfsfptr5805/clauseledger:agreement/CL-0002) |
+| **CL-0003** — *Legacy Enterprise MSA (High-Risk Redline Demo)* | `DRAFT` (`#1662543`) | `CRITICAL` (`80/100`, 5 flags) | `1,000,000 ugnot` locked | [Inspect CL-0003](https://onyx.testnets.gno.land/r/g1jnhmghp5g4dj90ru2wzuvd7jcgydfsfptr5805/clauseledger:agreement/CL-0003) |
+
+### Live Screenshots (`onyx.testnets.gno.land`)
+
+![ClauseLedger Live Dashboard](./demo/screenshots/01-dashboard.png)
+![CL-0003 Critical Risk Audit](./demo/screenshots/04-cl0003-findings.png)
+![CL-0001 Completed Audit Trail](./demo/screenshots/05-cl0001-audit.png)
 
 ---
 
